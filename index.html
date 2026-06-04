@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NQT Countdown Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <header class="header-panel">
+      <div class="top-left">
+        <p class="label">NQT COUNTDOWN</p>
+        <div class="countdown-values">
+          <div>
+            <span id="days-left" class="big-number">0</span>
+            <span class="small-label">Days</span>
+          </div>
+          <div>
+            <span id="hours-left" class="big-number">0</span>
+            <span class="small-label">Hours</span>
+          </div>
+          <div>
+            <span id="minutes-left" class="big-number">0</span>
+            <span class="small-label">Minutes</span>
+          </div>
+        </div>
+        <p class="subtext">Potential Study Hours Left: <span id="study-hours-left">0</span> Hours</p>
+      </div>
+      <div class="top-right">
+        <canvas id="clock" width="200" height="200"></canvas>
+      </div>
+    </header>
+
+    <section class="calendar-panel">
+      <div class="panel-title">June 2026 Calendar</div>
+      <div class="calendar-shell">
+        <div class="calendar-weekdays">
+          <span>Su</span>
+          <span>Mo</span>
+          <span>Tu</span>
+          <span>We</span>
+          <span>Th</span>
+          <span>Fr</span>
+          <span>Sa</span>
+        </div>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+    </section>
+
+    <section class="goals-panel">
+      <div class="panel-title">Today's Goals</div>
+      <ul>
+        <li><label><input type="checkbox" disabled /> Percentages</label></li>
+        <li><label><input type="checkbox" disabled /> Reasoning</label></li>
+        <li><label><input type="checkbox" disabled /> Verbal</label></li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
